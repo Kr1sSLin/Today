@@ -1,0 +1,14 @@
+{
+  "name": "今天",
+  "slug": "today",
+  "identifier": "dev.today.app",
+  "version": "0.1.0",
+  "main": "./app",
+  "out": "build",
+  "linux": {
+    "webview": false
+  },
+  "android": {
+    "minSdk": 26
+  }
+}

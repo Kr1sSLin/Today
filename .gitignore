@@ -1,0 +1,37 @@
+# 本地参考资料、MyGo 中间工程与构建产物
+ref/
+.mygo/
+build/
+dist/
+data/
+.idea/
+.vscode/
+
+# 运行时数据库、凭据与临时状态
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+state.json
+tokens.txt
+*.tmp
+.env
+.env.*
+
+# 编译产物、签名密钥与测试覆盖输出
+*.exe
+*.dll
+*.so
+*.dylib
+*.apk
+*.aab
+*.keystore
+*.jks
+*.test
+*.out
+coverage.*
+
+# 系统杂项
+.DS_Store
+Thumbs.db
